@@ -1,0 +1,59 @@
+{
+  "metadata": {
+    "id": "60dc7866-ba5e-4ffa-aaaf-e6c44f401492",
+    "platformVersion": "10.0.0",
+    "schemaVersion": "1.0.0"
+  },
+  "content": {
+    "projectId": "21c2a9b9-917a-437a-9538-9bac03d2b8db",
+    "description": "sss",
+    "botIds": [],
+    "botPoolId": "alias:pool-New bot pool",
+    "version": 1,
+    "actions": [
+      {
+        "name": "Delay",
+        "type": "Delay",
+        "version": "1.0.1",
+        "originId": "f36d9bfd-bccd-553d-b9a3-e634d9ecba37",
+        "actionId": "36012307-537e-4963-b991-c4db8b7653b1",
+        "actionDefinitionActionId": "4afc0589-d3bf-49d3-80e3-240be2146dcf",
+        "disabled": false,
+        "created": "0001-01-01T00:00:00Z",
+        "updated": "0001-01-01T00:00:00Z",
+        "isDeactivated": false,
+        "parameters": [
+          {
+            "key": "delay",
+            "type": "Number",
+            "value": "2"
+          },
+          {
+            "key": "failOnError",
+            "type": "Boolean",
+            "value": "true"
+          }
+        ],
+        "actions": [],
+        "context": [],
+        "tables": [],
+        "lists": [],
+        "variableMappings": [],
+        "variables": [],
+        "results": [],
+        "logs": [],
+        "status": 0,
+        "breakPoint": "None"
+      }
+    ],
+    "variableMappings": [],
+    "outputMappings": [],
+    "metaData": [],
+    "deleted": false,
+    "activityServiceType": "Gui",
+    "migratedToBotUuid": false,
+    "workspaceId": "11f9b659-a3aa-4857-8d41-48918da42acb",
+    "resourceId": "60dc7866-ba5e-4ffa-aaaf-e6c44f401492",
+    "name": "test"
+  }
+}

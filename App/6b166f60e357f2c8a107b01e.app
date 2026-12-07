@@ -116,8 +116,8 @@
     "favicon": "",
     "theme": {
       "palette": {
-        "type": "light",
-        "mode": "light",
+        "type": "dark",
+        "mode": "dark",
         "primary": {
           "main": "#3f51b5"
         },
@@ -137,14 +137,14 @@
           "main": "#2e7d32"
         },
         "background": {
-          "paper": "#fff",
-          "default": "#fff"
+          "paper": "#121212",
+          "default": "#121212"
         },
         "text": {
-          "primary": "rgba(0, 0, 0, 0.87)",
-          "secondary": "rgba(0, 0, 0, 0.6)",
-          "disabled": "rgba(0, 0, 0, 0.38)",
-          "hint": "rgba(0, 0, 0, 0.38)"
+          "primary": "#fff",
+          "secondary": "rgba(255, 255, 255, 0.7)",
+          "disabled": "rgba(255, 255, 255, 0.5)",
+          "hint": "rgba(255, 255, 255, 0.38)"
         }
       },
       "shape": {
@@ -154,6 +154,7 @@
         "fontFamily": "\u0022Inter var\u0022, system-ui, -apple-system, BlinkMacSystemFont, \u0022Segoe UI\u0022, Roboto, \u0022Helvetica Neue\u0022, Arial, \u0022Noto Sans\u0022, sans-serif, \u0022Apple Color Emoji\u0022, \u0022Segoe UI Emoji\u0022, \u0022Segoe UI Symbol\u0022, \u0022Noto Color Emoji\u0022",
         "fontSize": 14
       },
+      "viewportMode": "snap",
       "breakpoints": {
         "xs": 414,
         "sm": 768,

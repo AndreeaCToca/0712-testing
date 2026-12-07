@@ -1,4 +1,14 @@
 {
   "version": 1,
-  "workspaceId": "11f9b659-a3aa-4857-8d41-48918da42acb"
+  "workspaceId": "11f9b659-a3aa-4857-8d41-48918da42acb",
+  "environmentMappings": [
+    {
+      "resourceType": "BotPool",
+      "aliasKey": "pool-New bot pool",
+      "aliasValue": "alias:pool-New bot pool",
+      "referencedByResourceIds": [
+        "60dc7866-ba5e-4ffa-aaaf-e6c44f401492"
+      ]
+    }
+  ]
 }
