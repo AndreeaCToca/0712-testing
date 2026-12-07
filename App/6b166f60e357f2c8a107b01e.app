@@ -28,6 +28,16 @@
         "hidden": false,
         "restricted": false,
         "parameters": []
+      },
+      {
+        "id": "15db568d-f9c4-40e0-ad40-9607807d7144",
+        "pageId": "6b167c14e357f2c8a107b025",
+        "pageEntityId": "ee642dc9-6bc0-4cd1-8f1a-85c41702d5fe",
+        "slug": "login",
+        "name": "login",
+        "hidden": false,
+        "restricted": false,
+        "parameters": []
       }
     ],
     "dependencies": [
@@ -46,6 +56,24 @@
         "value": true
       }
     ],
+    "auth": {
+      "trackGroupsAndRoles": true,
+      "secret": "1fc523d6c9624e7f162d99ec01dab021",
+      "provider": {
+        "type": "UserPassProvider",
+        "usernameField": "username",
+        "passwordField": "password",
+        "loginPageId": "15db568d-f9c4-40e0-ad40-9607807d7144",
+        "allowRegistration": true,
+        "requireApproval": false,
+        "approvalField": "approved",
+        "useAccessToken": false,
+        "autoRegister": false
+      },
+      "isOAuthProvider": false,
+      "isUserPassProvider": true,
+      "isOpenIdProvider": false
+    },
     "favicon": "",
     "theme": {
       "palette": {
