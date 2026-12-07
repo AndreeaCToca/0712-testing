@@ -1,0 +1,12 @@
+{
+  "datastoreId": "d4669fcc-8cf5-4040-9d9c-9929499548f6",
+  "uuid": "01a25079-4ebd-7228-976d-afc7f29ea5d0",
+  "key": "test",
+  "type": "TableV3",
+  "value": "01a25079-4ebd-7228-976d-afc7f29ea5d0",
+  "tableId": "01a25079-4ebd-7228-976d-afc7f29ea5d0",
+  "position": [
+    5,
+    31
+  ]
+}
