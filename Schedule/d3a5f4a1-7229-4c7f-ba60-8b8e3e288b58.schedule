@@ -1,0 +1,24 @@
+{
+  "metadata": {
+    "id": "d3a5f4a1-7229-4c7f-ba60-8b8e3e288b58",
+    "platformVersion": "10.0.0",
+    "schemaVersion": "1.0.0"
+  },
+  "content": {
+    "projectId": "21c2a9b9-917a-437a-9538-9bac03d2b8db",
+    "jobName": "wf 712",
+    "jobId": "d3a5f4a1-7229-4c7f-ba60-8b8e3e288b58",
+    "workflowId": "3df71aa1-dbd6-4c99-adab-a9940ac4b5c7",
+    "jobArgs": [],
+    "cron": "0-59/1 * * * *",
+    "startDateTime": "2026-12-07T13:17:00Z",
+    "oneOffDateTime": "0001-01-01T00:00:00Z",
+    "unitOfInterval": 1,
+    "interval": 1,
+    "enabled": true,
+    "deactivated": false,
+    "workspaceId": "11f9b659-a3aa-4857-8d41-48918da42acb",
+    "resourceId": "d3a5f4a1-7229-4c7f-ba60-8b8e3e288b58",
+    "name": "wf 712"
+  }
+}
