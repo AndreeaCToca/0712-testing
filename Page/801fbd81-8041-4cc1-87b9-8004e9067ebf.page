@@ -18,7 +18,8 @@
           "options": {},
           "slots": {
             "root": [
-              "1d148b18-0abb-4af4-b8cd-1a2f27b037b9"
+              "1d148b18-0abb-4af4-b8cd-1a2f27b037b9",
+              "b93f3a43-a333-4679-aa59-98c44c7888fe"
             ]
           },
           "classes": {
@@ -36,10 +37,17 @@
               "2e2611f1-6649-45e4-b963-f422293c25cf"
             ]
           },
-          "options": {},
+          "options": {
+            "spaceBetween": 0,
+            "align": "stretch",
+            "justify": "start",
+            "direction": 1
+          },
           "slotProps": {},
           "classes": {
-            "root": []
+            "root": [
+              "p-6"
+            ]
           }
         },
         "f469c4b1-45d4-4172-9ac8-30ed4b7c177b": {
@@ -144,6 +152,66 @@
               ]
             },
             "eventListenerName": "2e2611f1-6649-45e4-b963-f422293c25cf_setValue"
+          },
+          "slotProps": {},
+          "classes": {
+            "root": []
+          }
+        },
+        "b93f3a43-a333-4679-aa59-98c44c7888fe": {
+          "definitionId": "000fb580-28fa-4798-a568-504aef84b5d2",
+          "id": "b93f3a43-a333-4679-aa59-98c44c7888fe",
+          "name": "Card_vnMk",
+          "slots": {
+            "root": [
+              "62eefc3a-aa35-4c9d-b954-9b261eec1a6a"
+            ]
+          },
+          "options": {
+            "showHeader": true,
+            "title": "Card title",
+            "subheader": "",
+            "outlined": false
+          },
+          "slotProps": {},
+          "classes": {
+            "root": []
+          }
+        },
+        "62eefc3a-aa35-4c9d-b954-9b261eec1a6a": {
+          "definitionId": "04d449e8-2206-4659-8337-40c3192f2be9",
+          "id": "62eefc3a-aa35-4c9d-b954-9b261eec1a6a",
+          "name": "Button_Gkhd",
+          "slots": {},
+          "options": {
+            "label": [
+              {
+                "kind": "text",
+                "text": ""
+              },
+              {
+                "kind": "chip",
+                "chip": {
+                  "type": "dataStore",
+                  "dataStoreId": "d4669fcc-8cf5-4040-9d9c-9929499548f6",
+                  "variable": "text",
+                  "subscribeToChanges": true
+                }
+              },
+              {
+                "kind": "text",
+                "text": ""
+              }
+            ],
+            "color": "primary",
+            "variant": "contained",
+            "fullWidth": false,
+            "size": "medium",
+            "disableElevation": false,
+            "square": false,
+            "eventListenerName": "62eefc3a-aa35-4c9d-b954-9b261eec1a6a_toggleDisabled",
+            "disabled": false,
+            "invertDisabledVal": false
           },
           "slotProps": {},
           "classes": {

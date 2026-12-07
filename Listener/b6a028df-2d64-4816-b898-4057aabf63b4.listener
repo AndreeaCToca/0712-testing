@@ -1,0 +1,26 @@
+{
+  "metadata": {
+    "id": "b6a028df-2d64-4816-b898-4057aabf63b4",
+    "platformVersion": "10.0.0",
+    "schemaVersion": "1.0.0"
+  },
+  "content": {
+    "listenerId": "b6a028df-2d64-4816-b898-4057aabf63b4",
+    "version": "",
+    "public": false,
+    "description": "712",
+    "apiKeys": [
+      {
+        "name": "Untitled key",
+        "expirationDate": "2027-01-06T09:06:26Z",
+        "key": "fda2929f-f1be-407a-acfb-f5971cf6cdd2"
+      }
+    ],
+    "inputs": [],
+    "workflowId": "3df71aa1-dbd6-4c99-adab-a9940ac4b5c7",
+    "deactivated": false,
+    "workspaceId": "11f9b659-a3aa-4857-8d41-48918da42acb",
+    "resourceId": "b6a028df-2d64-4816-b898-4057aabf63b4",
+    "name": "712"
+  }
+}

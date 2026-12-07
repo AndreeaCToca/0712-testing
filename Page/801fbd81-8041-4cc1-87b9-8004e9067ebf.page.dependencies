@@ -10,6 +10,16 @@
         "definitionId": "728a5274-cd5d-4777-8380-59bd716ba402",
         "name": "Text",
         "version": "0.0.10"
+      },
+      {
+        "definitionId": "000fb580-28fa-4798-a568-504aef84b5d2",
+        "name": "Card",
+        "version": "0.0.5"
+      },
+      {
+        "definitionId": "04d449e8-2206-4659-8337-40c3192f2be9",
+        "name": "Button",
+        "version": "0.0.6"
       }
     ]
   }
