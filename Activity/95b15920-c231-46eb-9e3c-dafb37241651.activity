@@ -1,0 +1,24 @@
+{
+  "metadata": {
+    "id": "95b15920-c231-46eb-9e3c-dafb37241651",
+    "platformVersion": "10.0.0",
+    "schemaVersion": "1.0.0"
+  },
+  "content": {
+    "projectId": "21c2a9b9-917a-437a-9538-9bac03d2b8db",
+    "description": "test",
+    "botIds": [],
+    "botPoolId": "alias:pool-New bot pool",
+    "version": 1,
+    "actions": [],
+    "variableMappings": [],
+    "outputMappings": [],
+    "metaData": [],
+    "deleted": false,
+    "activityServiceType": "Gui",
+    "migratedToBotUuid": false,
+    "workspaceId": "11f9b659-a3aa-4857-8d41-48918da42acb",
+    "resourceId": "95b15920-c231-46eb-9e3c-dafb37241651",
+    "name": "bol"
+  }
+}
