@@ -1,0 +1,83 @@
+{
+  "metadata": {
+    "id": "45baa95e-ea92-43ae-8e82-d8d7b2745827",
+    "platformVersion": "10.0.0",
+    "schemaVersion": "1.0.0"
+  },
+  "content": {
+    "projectId": "21c2a9b9-917a-437a-9538-9bac03d2b8db",
+    "description": "test",
+    "botIds": [],
+    "version": 1,
+    "actions": [
+      {
+        "name": "Set Datastore Variable",
+        "type": "SetDatastoreVariable",
+        "version": "3.1.0",
+        "originId": "f19320a2-0039-5772-816b-7f6571158718",
+        "actionId": "8abfd4ae-5ad2-4b71-bde1-5be0cf0eb8c6",
+        "actionDefinitionActionId": "a124a517-892a-437a-885a-f7610b5f44e1",
+        "disabled": false,
+        "created": "0001-01-01T00:00:00Z",
+        "updated": "0001-01-01T00:00:00Z",
+        "isDeactivated": false,
+        "parameters": [
+          {
+            "key": "dataStoreId",
+            "type": "String",
+            "value": "\u0022d4669fcc-8cf5-4040-9d9c-9929499548f6\u0022"
+          },
+          {
+            "key": "variableType",
+            "type": "String",
+            "value": "\u0022String\u0022"
+          },
+          {
+            "key": "variable",
+            "type": "String",
+            "value": "\u0022testing\u0022"
+          },
+          {
+            "key": "data",
+            "type": "String",
+            "value": "\u0022hello22\u0022"
+          },
+          {
+            "key": "timeout",
+            "type": "Number",
+            "value": "30000"
+          },
+          {
+            "key": "errorOnTimeout",
+            "type": "Boolean",
+            "value": "true"
+          },
+          {
+            "key": "failOnError",
+            "type": "Boolean",
+            "value": "true"
+          }
+        ],
+        "actions": [],
+        "context": [],
+        "tables": [],
+        "lists": [],
+        "variableMappings": [],
+        "variables": [],
+        "results": [],
+        "logs": [],
+        "status": 0,
+        "breakPoint": "None"
+      }
+    ],
+    "variableMappings": [],
+    "outputMappings": [],
+    "metaData": [],
+    "deleted": false,
+    "activityServiceType": "Stateless",
+    "migratedToBotUuid": false,
+    "workspaceId": "11f9b659-a3aa-4857-8d41-48918da42acb",
+    "resourceId": "45baa95e-ea92-43ae-8e82-d8d7b2745827",
+    "name": "set"
+  }
+}

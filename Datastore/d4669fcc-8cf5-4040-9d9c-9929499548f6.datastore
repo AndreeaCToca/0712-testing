@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "id": "d4669fcc-8cf5-4040-9d9c-9929499548f6",
+    "platformVersion": "10.0.0",
+    "schemaVersion": "2.0.0"
+  },
+  "content": {
+    "uuid": "d4669fcc-8cf5-4040-9d9c-9929499548f6",
+    "description": "",
+    "datastoreType": "Internal",
+    "workspaceId": "11f9b659-a3aa-4857-8d41-48918da42acb",
+    "resourceId": "d4669fcc-8cf5-4040-9d9c-9929499548f6",
+    "name": "datastore0712"
+  }
+}
