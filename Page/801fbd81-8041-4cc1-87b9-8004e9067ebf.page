@@ -17,8 +17,135 @@
           "id": "fbc33e99-a3ec-4c97-b146-4ece35b4a0b1",
           "options": {},
           "slots": {
-            "root": []
+            "root": [
+              "1d148b18-0abb-4af4-b8cd-1a2f27b037b9"
+            ]
           },
+          "classes": {
+            "root": []
+          }
+        },
+        "1d148b18-0abb-4af4-b8cd-1a2f27b037b9": {
+          "definitionId": "c86e9279-7213-4e99-9646-c65f9c98b9ca",
+          "id": "1d148b18-0abb-4af4-b8cd-1a2f27b037b9",
+          "name": "Flex Layout_xiql",
+          "slots": {
+            "root": [
+              "f469c4b1-45d4-4172-9ac8-30ed4b7c177b",
+              "4b7b43f7-d6ae-4c91-a75d-8deb630848cc",
+              "2e2611f1-6649-45e4-b963-f422293c25cf"
+            ]
+          },
+          "options": {},
+          "slotProps": {},
+          "classes": {
+            "root": []
+          }
+        },
+        "f469c4b1-45d4-4172-9ac8-30ed4b7c177b": {
+          "definitionId": "728a5274-cd5d-4777-8380-59bd716ba402",
+          "id": "f469c4b1-45d4-4172-9ac8-30ed4b7c177b",
+          "name": "Text_odZw",
+          "slots": {},
+          "options": {
+            "value": {
+              "model": "{\u0022blocks\u0022:[{\u0022key\u0022:\u0022fb8j0\u0022,\u0022text\u0022:\u0022env var: text\u200B\u0022,\u0022type\u0022:\u0022header-two\u0022,\u0022depth\u0022:0,\u0022inlineStyleRanges\u0022:[],\u0022entityRanges\u0022:[{\u0022offset\u0022:9,\u0022length\u0022:4,\u0022key\u0022:0}],\u0022data\u0022:{}}],\u0022entityMap\u0022:{\u00220\u0022:{\u0022type\u0022:\u0022DATACHIP\u0022,\u0022mutability\u0022:\u0022IMMUTABLE\u0022,\u0022data\u0022:{\u0022datachip\u0022:{\u0022type\u0022:\u0022dataStore\u0022,\u0022dataStoreId\u0022:\u0022d4669fcc-8cf5-4040-9d9c-9929499548f6\u0022,\u0022variable\u0022:\u0022text\u0022,\u0022subscribeToChanges\u0022:true}}}}}",
+              "fonts": []
+            },
+            "maxWidth": "",
+            "minWidth": "",
+            "palette": {
+              "name": "toca",
+              "colours": [
+                "#ffffff",
+                "#dcdcdc",
+                "#bbbbbb",
+                "#707070",
+                "#e91e63",
+                "#470e3b",
+                "#ad1457",
+                "#682e40",
+                "#880e4f",
+                "#1565C0",
+                "#6a1b9a",
+                "#551046"
+              ]
+            },
+            "eventListenerName": "f469c4b1-45d4-4172-9ac8-30ed4b7c177b_setValue"
+          },
+          "slotProps": {},
+          "classes": {
+            "root": []
+          }
+        },
+        "4b7b43f7-d6ae-4c91-a75d-8deb630848cc": {
+          "definitionId": "728a5274-cd5d-4777-8380-59bd716ba402",
+          "id": "4b7b43f7-d6ae-4c91-a75d-8deb630848cc",
+          "name": "Text_wRnr",
+          "slots": {},
+          "options": {
+            "value": {
+              "model": "{\u0022blocks\u0022:[{\u0022key\u0022:\u0022fb8j0\u0022,\u0022text\u0022:\u0022var: text2no\u200B\u0022,\u0022type\u0022:\u0022header-two\u0022,\u0022depth\u0022:0,\u0022inlineStyleRanges\u0022:[],\u0022entityRanges\u0022:[{\u0022offset\u0022:5,\u0022length\u0022:7,\u0022key\u0022:0}],\u0022data\u0022:{}}],\u0022entityMap\u0022:{\u00220\u0022:{\u0022type\u0022:\u0022DATACHIP\u0022,\u0022mutability\u0022:\u0022IMMUTABLE\u0022,\u0022data\u0022:{\u0022datachip\u0022:{\u0022type\u0022:\u0022dataStore\u0022,\u0022dataStoreId\u0022:\u0022d4669fcc-8cf5-4040-9d9c-9929499548f6\u0022,\u0022variable\u0022:\u0022text2no\u0022,\u0022subscribeToChanges\u0022:true}}}}}",
+              "fonts": []
+            },
+            "maxWidth": "",
+            "minWidth": "",
+            "palette": {
+              "name": "toca",
+              "colours": [
+                "#ffffff",
+                "#dcdcdc",
+                "#bbbbbb",
+                "#707070",
+                "#e91e63",
+                "#470e3b",
+                "#ad1457",
+                "#682e40",
+                "#880e4f",
+                "#1565C0",
+                "#6a1b9a",
+                "#551046"
+              ]
+            },
+            "eventListenerName": "4b7b43f7-d6ae-4c91-a75d-8deb630848cc_setValue"
+          },
+          "slotProps": {},
+          "classes": {
+            "root": []
+          }
+        },
+        "2e2611f1-6649-45e4-b963-f422293c25cf": {
+          "definitionId": "728a5274-cd5d-4777-8380-59bd716ba402",
+          "id": "2e2611f1-6649-45e4-b963-f422293c25cf",
+          "name": "Text_OsSP",
+          "slots": {},
+          "options": {
+            "value": {
+              "model": "{\u0022blocks\u0022:[{\u0022key\u0022:\u0022fb8j0\u0022,\u0022text\u0022:\u0022var from auto: testing\u200B\u0022,\u0022type\u0022:\u0022header-two\u0022,\u0022depth\u0022:0,\u0022inlineStyleRanges\u0022:[],\u0022entityRanges\u0022:[{\u0022offset\u0022:15,\u0022length\u0022:7,\u0022key\u0022:0}],\u0022data\u0022:{}}],\u0022entityMap\u0022:{\u00220\u0022:{\u0022type\u0022:\u0022DATACHIP\u0022,\u0022mutability\u0022:\u0022IMMUTABLE\u0022,\u0022data\u0022:{\u0022datachip\u0022:{\u0022type\u0022:\u0022dataStore\u0022,\u0022dataStoreId\u0022:\u0022d4669fcc-8cf5-4040-9d9c-9929499548f6\u0022,\u0022variable\u0022:\u0022testing\u0022,\u0022subscribeToChanges\u0022:true}}}}}",
+              "fonts": []
+            },
+            "maxWidth": "",
+            "minWidth": "",
+            "palette": {
+              "name": "toca",
+              "colours": [
+                "#ffffff",
+                "#dcdcdc",
+                "#bbbbbb",
+                "#707070",
+                "#e91e63",
+                "#470e3b",
+                "#ad1457",
+                "#682e40",
+                "#880e4f",
+                "#1565C0",
+                "#6a1b9a",
+                "#551046"
+              ]
+            },
+            "eventListenerName": "2e2611f1-6649-45e4-b963-f422293c25cf_setValue"
+          },
+          "slotProps": {},
           "classes": {
             "root": []
           }
