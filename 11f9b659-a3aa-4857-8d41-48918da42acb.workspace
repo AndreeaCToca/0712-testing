@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "id": "11f9b659-a3aa-4857-8d41-48918da42acb",
+    "platformVersion": "10.0.0",
+    "schemaVersion": "1.0.0"
+  },
+  "content": {
+    "id": "11f9b659-a3aa-4857-8d41-48918da42acb",
+    "accent": "#533e6e",
+    "route": "0712",
+    "description": "0712",
+    "cmsEnabled": false,
+    "versioning": true,
+    "workspaceId": "11f9b659-a3aa-4857-8d41-48918da42acb",
+    "resourceId": "11f9b659-a3aa-4857-8d41-48918da42acb",
+    "name": "0712"
+  }
+}
