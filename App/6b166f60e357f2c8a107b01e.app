@@ -58,6 +58,7 @@
     ],
     "auth": {
       "trackGroupsAndRoles": true,
+      "appTeamId": "010d40f9-5455-46c6-947f-bea8e80a5e38",
       "secret": "1fc523d6c9624e7f162d99ec01dab021",
       "provider": {
         "type": "UserPassProvider",
