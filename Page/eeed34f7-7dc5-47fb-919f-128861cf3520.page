@@ -31,7 +31,8 @@
           "name": "CTAwidePic",
           "slots": {
             "root": [
-              "a692c725-38ab-4c57-9172-7df231b4a99c"
+              "a692c725-38ab-4c57-9172-7df231b4a99c",
+              "b9eb4739-803a-4233-948b-867eee478346"
             ]
           },
           "options": {
@@ -334,6 +335,282 @@
                 }
               }
             }
+          }
+        },
+        "b9eb4739-803a-4233-948b-867eee478346": {
+          "definitionId": "056f72ab-594c-427c-9675-ebaa0b861550",
+          "id": "b9eb4739-803a-4233-948b-867eee478346",
+          "name": "Flex Layout_emEJ",
+          "slots": {
+            "root": [
+              "8c1c6e69-e647-4b04-b235-c16fe0d9bc40"
+            ]
+          },
+          "options": {
+            "spaceBetween": 6,
+            "align": "center",
+            "justify": "evenly",
+            "direction": 0
+          },
+          "slotProps": {},
+          "classes": {
+            "root": [
+              "p-12"
+            ]
+          },
+          "style": {
+            "backgroundColor": "#f6f6f6"
+          }
+        },
+        "b064a270-4050-43d2-bd89-939ac42e9142": {
+          "definitionId": "056f72ab-594c-427c-9675-ebaa0b861550",
+          "id": "b064a270-4050-43d2-bd89-939ac42e9142",
+          "name": "Flex Layout_YVxb",
+          "slots": {
+            "root": [
+              "ca05e14f-05e6-4ae6-b1ef-cd824307d560"
+            ]
+          },
+          "options": {
+            "spaceBetween": 0,
+            "align": "center",
+            "justify": "center",
+            "direction": 1
+          },
+          "slotProps": {},
+          "classes": {
+            "root": []
+          }
+        },
+        "8c1c6e69-e647-4b04-b235-c16fe0d9bc40": {
+          "definitionId": "056f72ab-594c-427c-9675-ebaa0b861550",
+          "id": "8c1c6e69-e647-4b04-b235-c16fe0d9bc40",
+          "name": "Flex Layout_byCL",
+          "slots": {
+            "root": [
+              "b064a270-4050-43d2-bd89-939ac42e9142",
+              "60b7680b-6a3a-42f1-aa96-30379a55ec4d",
+              "470b2349-1c7c-49ae-989d-cb5ec80d1c98",
+              "d8b94f15-8b2b-4e08-9a01-565c3e7f01d0"
+            ]
+          },
+          "options": {
+            "spaceBetween": 12,
+            "align": "center",
+            "justify": "evenly",
+            "direction": 0
+          },
+          "slotProps": {},
+          "classes": {
+            "root": [
+              "w-3/4",
+              "py-0",
+              "px-0"
+            ]
+          }
+        },
+        "ca05e14f-05e6-4ae6-b1ef-cd824307d560": {
+          "definitionId": "ce4cd650-48f2-4158-b9db-bb3120ce5bf9",
+          "id": "ca05e14f-05e6-4ae6-b1ef-cd824307d560",
+          "name": "Text_LzrY",
+          "slots": {},
+          "options": {
+            "value": {
+              "model": "{\u0022blocks\u0022:[{\u0022key\u0022:\u00228mn0s\u0022,\u0022text\u0022:\u0022501%\u0022,\u0022type\u0022:\u0022header-three\u0022,\u0022depth\u0022:0,\u0022inlineStyleRanges\u0022:[{\u0022offset\u0022:0,\u0022length\u0022:4,\u0022style\u0022:\u0022CUSTOM_FONT_WEIGHT_700\u0022}],\u0022entityRanges\u0022:[],\u0022data\u0022:{\u0022alignment\u0022:\u0022center\u0022}},{\u0022key\u0022:\u002233l1e\u0022,\u0022text\u0022:\u0022Meditatio Guru\u0022,\u0022type\u0022:\u0022header-five\u0022,\u0022depth\u0022:0,\u0022inlineStyleRanges\u0022:[],\u0022entityRanges\u0022:[],\u0022data\u0022:{\u0022alignment\u0022:\u0022center\u0022}}],\u0022entityMap\u0022:{}}",
+              "fonts": []
+            },
+            "maxWidth": "",
+            "minWidth": "",
+            "palette": {
+              "name": "toca",
+              "colours": [
+                "#ffffff",
+                "#dcdcdc",
+                "#bbbbbb",
+                "#707070",
+                "#e91e63",
+                "#470e3b",
+                "#ad1457",
+                "#682e40",
+                "#880e4f",
+                "#1565C0",
+                "#6a1b9a",
+                "#551046"
+              ]
+            },
+            "eventListenerName": "ca05e14f-05e6-4ae6-b1ef-cd824307d560_setValue"
+          },
+          "slotProps": {},
+          "classes": {
+            "root": []
+          }
+        },
+        "e0e0edc2-2332-4c27-b98f-feac37424fd7": {
+          "definitionId": "ce4cd650-48f2-4158-b9db-bb3120ce5bf9",
+          "id": "e0e0edc2-2332-4c27-b98f-feac37424fd7",
+          "name": "Text_dqFy",
+          "slots": {},
+          "options": {
+            "value": {
+              "model": "{\u0022blocks\u0022:[{\u0022key\u0022:\u00228mn0s\u0022,\u0022text\u0022:\u0022\u00A36.2M\u0022,\u0022type\u0022:\u0022header-three\u0022,\u0022depth\u0022:0,\u0022inlineStyleRanges\u0022:[{\u0022offset\u0022:0,\u0022length\u0022:5,\u0022style\u0022:\u0022CUSTOM_FONT_WEIGHT_700\u0022}],\u0022entityRanges\u0022:[],\u0022data\u0022:{\u0022alignment\u0022:\u0022center\u0022}},{\u0022key\u0022:\u002233l1e\u0022,\u0022text\u0022:\u0022Reticulantes Splinae\u0022,\u0022type\u0022:\u0022header-five\u0022,\u0022depth\u0022:0,\u0022inlineStyleRanges\u0022:[],\u0022entityRanges\u0022:[],\u0022data\u0022:{\u0022alignment\u0022:\u0022center\u0022}}],\u0022entityMap\u0022:{}}",
+              "fonts": []
+            },
+            "maxWidth": "",
+            "minWidth": "",
+            "palette": {
+              "name": "toca",
+              "colours": [
+                "#ffffff",
+                "#dcdcdc",
+                "#bbbbbb",
+                "#707070",
+                "#e91e63",
+                "#470e3b",
+                "#ad1457",
+                "#682e40",
+                "#880e4f",
+                "#1565C0",
+                "#6a1b9a",
+                "#551046"
+              ]
+            },
+            "eventListenerName": "ca05e14f-05e6-4ae6-b1ef-cd824307d560_setValue"
+          },
+          "slotProps": {},
+          "classes": {
+            "root": []
+          }
+        },
+        "60b7680b-6a3a-42f1-aa96-30379a55ec4d": {
+          "definitionId": "056f72ab-594c-427c-9675-ebaa0b861550",
+          "id": "60b7680b-6a3a-42f1-aa96-30379a55ec4d",
+          "name": "Flex Layout_uPZo",
+          "slots": {
+            "root": [
+              "e0e0edc2-2332-4c27-b98f-feac37424fd7"
+            ]
+          },
+          "options": {
+            "spaceBetween": 0,
+            "align": "center",
+            "justify": "center",
+            "direction": 1
+          },
+          "slotProps": {},
+          "classes": {
+            "root": []
+          }
+        },
+        "71cd5b68-e9cf-4496-bb8b-05e9f7a28c67": {
+          "definitionId": "ce4cd650-48f2-4158-b9db-bb3120ce5bf9",
+          "id": "71cd5b68-e9cf-4496-bb8b-05e9f7a28c67",
+          "name": "Text_PoFb",
+          "slots": {},
+          "options": {
+            "value": {
+              "model": "{\u0022blocks\u0022:[{\u0022key\u0022:\u00228mn0s\u0022,\u0022text\u0022:\u002299\u0022,\u0022type\u0022:\u0022header-three\u0022,\u0022depth\u0022:0,\u0022inlineStyleRanges\u0022:[{\u0022offset\u0022:0,\u0022length\u0022:2,\u0022style\u0022:\u0022CUSTOM_FONT_WEIGHT_700\u0022}],\u0022entityRanges\u0022:[],\u0022data\u0022:{\u0022alignment\u0022:\u0022center\u0022}},{\u0022key\u0022:\u002233l1e\u0022,\u0022text\u0022:\u0022Felices clientes\u0022,\u0022type\u0022:\u0022header-five\u0022,\u0022depth\u0022:0,\u0022inlineStyleRanges\u0022:[],\u0022entityRanges\u0022:[],\u0022data\u0022:{\u0022alignment\u0022:\u0022center\u0022}}],\u0022entityMap\u0022:{}}",
+              "fonts": []
+            },
+            "maxWidth": "",
+            "minWidth": "",
+            "palette": {
+              "name": "toca",
+              "colours": [
+                "#ffffff",
+                "#dcdcdc",
+                "#bbbbbb",
+                "#707070",
+                "#e91e63",
+                "#470e3b",
+                "#ad1457",
+                "#682e40",
+                "#880e4f",
+                "#1565C0",
+                "#6a1b9a",
+                "#551046"
+              ]
+            },
+            "eventListenerName": "ca05e14f-05e6-4ae6-b1ef-cd824307d560_setValue"
+          },
+          "slotProps": {},
+          "classes": {
+            "root": []
+          }
+        },
+        "470b2349-1c7c-49ae-989d-cb5ec80d1c98": {
+          "definitionId": "056f72ab-594c-427c-9675-ebaa0b861550",
+          "id": "470b2349-1c7c-49ae-989d-cb5ec80d1c98",
+          "name": "Flex Layout_EzHq",
+          "slots": {
+            "root": [
+              "71cd5b68-e9cf-4496-bb8b-05e9f7a28c67"
+            ]
+          },
+          "options": {
+            "spaceBetween": 0,
+            "align": "center",
+            "justify": "center",
+            "direction": 1
+          },
+          "slotProps": {},
+          "classes": {
+            "root": []
+          }
+        },
+        "542ef6e0-340d-4b7d-81b4-77a8105c00ab": {
+          "definitionId": "ce4cd650-48f2-4158-b9db-bb3120ce5bf9",
+          "id": "542ef6e0-340d-4b7d-81b4-77a8105c00ab",
+          "name": "Text_IrnR",
+          "slots": {},
+          "options": {
+            "value": {
+              "model": "{\u0022blocks\u0022:[{\u0022key\u0022:\u00228mn0s\u0022,\u0022text\u0022:\u002224ms\u0022,\u0022type\u0022:\u0022header-three\u0022,\u0022depth\u0022:0,\u0022inlineStyleRanges\u0022:[{\u0022offset\u0022:0,\u0022length\u0022:4,\u0022style\u0022:\u0022CUSTOM_FONT_WEIGHT_700\u0022}],\u0022entityRanges\u0022:[],\u0022data\u0022:{\u0022alignment\u0022:\u0022center\u0022}},{\u0022key\u0022:\u002233l1e\u0022,\u0022text\u0022:\u0022Lorem Ipsum\u0022,\u0022type\u0022:\u0022header-five\u0022,\u0022depth\u0022:0,\u0022inlineStyleRanges\u0022:[],\u0022entityRanges\u0022:[],\u0022data\u0022:{\u0022alignment\u0022:\u0022center\u0022}}],\u0022entityMap\u0022:{}}",
+              "fonts": []
+            },
+            "maxWidth": "",
+            "minWidth": "",
+            "palette": {
+              "name": "toca",
+              "colours": [
+                "#ffffff",
+                "#dcdcdc",
+                "#bbbbbb",
+                "#707070",
+                "#e91e63",
+                "#470e3b",
+                "#ad1457",
+                "#682e40",
+                "#880e4f",
+                "#1565C0",
+                "#6a1b9a",
+                "#551046"
+              ]
+            },
+            "eventListenerName": "ca05e14f-05e6-4ae6-b1ef-cd824307d560_setValue"
+          },
+          "slotProps": {},
+          "classes": {
+            "root": []
+          }
+        },
+        "d8b94f15-8b2b-4e08-9a01-565c3e7f01d0": {
+          "definitionId": "056f72ab-594c-427c-9675-ebaa0b861550",
+          "id": "d8b94f15-8b2b-4e08-9a01-565c3e7f01d0",
+          "name": "Flex Layout_MnOL",
+          "slots": {
+            "root": [
+              "542ef6e0-340d-4b7d-81b4-77a8105c00ab"
+            ]
+          },
+          "options": {
+            "spaceBetween": 0,
+            "align": "center",
+            "justify": "center",
+            "direction": 1
+          },
+          "slotProps": {},
+          "classes": {
+            "root": []
           }
         }
       },

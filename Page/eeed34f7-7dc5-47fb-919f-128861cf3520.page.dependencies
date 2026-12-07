@@ -20,6 +20,16 @@
         "definitionId": "ebb7da6a-c638-42c0-84b5-aeec4b4043ec",
         "name": "Link Button",
         "version": "0.0.5"
+      },
+      {
+        "definitionId": "056f72ab-594c-427c-9675-ebaa0b861550",
+        "name": "Flex Layout",
+        "version": "0.0.4"
+      },
+      {
+        "definitionId": "ce4cd650-48f2-4158-b9db-bb3120ce5bf9",
+        "name": "Text",
+        "version": "0.0.4"
       }
     ]
   }
