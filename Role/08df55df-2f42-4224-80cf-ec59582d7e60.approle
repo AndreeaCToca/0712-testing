@@ -9,6 +9,13 @@
     "description": "Administrator",
     "permissions": [
       {
+        "resourceId": "12e59cff-ab5f-4fe2-8b9f-42b640b63a45",
+        "resourceType": "AppPage",
+        "permissions": [
+          "Read"
+        ]
+      },
+      {
         "resourceId": "add_customers_500000_table_row",
         "resourceType": "Listener",
         "permissions": [

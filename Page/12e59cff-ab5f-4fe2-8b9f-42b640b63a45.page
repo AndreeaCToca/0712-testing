@@ -17,8 +17,150 @@
           "id": "285aced1-6d6f-452e-8166-11fae3eb49a3",
           "options": {},
           "slots": {
-            "root": []
+            "root": [
+              "77863751-2ed9-4494-903e-268af2f57784"
+            ]
           },
+          "classes": {
+            "root": []
+          }
+        },
+        "77863751-2ed9-4494-903e-268af2f57784": {
+          "definitionId": "c86e9279-7213-4e99-9646-c65f9c98b9ca",
+          "id": "77863751-2ed9-4494-903e-268af2f57784",
+          "name": "Flex Layout_jJEt",
+          "slots": {
+            "root": [
+              "3345b152-8863-4825-a479-99366d2362a0"
+            ]
+          },
+          "options": {
+            "spaceBetween": 0,
+            "align": "stretch",
+            "justify": "start",
+            "direction": 1
+          },
+          "slotProps": {},
+          "classes": {
+            "root": []
+          }
+        },
+        "3345b152-8863-4825-a479-99366d2362a0": {
+          "definitionId": "0579aaff-8a98-477c-99b9-8e7b385d486f",
+          "id": "3345b152-8863-4825-a479-99366d2362a0",
+          "name": "Repeating Layout_oKwf",
+          "slots": {
+            "template": [
+              "9315facc-f974-4882-ba70-8aa66ebd8536"
+            ]
+          },
+          "options": {
+            "dataSource": {
+              "type": "tableV3",
+              "dataStoreId": "d4669fcc-8cf5-4040-9d9c-9929499548f6",
+              "id": "01a25a4a-3b3b-7706-a74c-00e0dd456637",
+              "name": "customers_500000",
+              "subscribeToChanges": true,
+              "offset": 0,
+              "limit": 1000,
+              "isView": false
+            },
+            "emptyText": "No data available",
+            "display": "block",
+            "columns": {
+              "xs": 12
+            },
+            "direction": "row",
+            "justify": "flex-start",
+            "alignment": "flex-start",
+            "spacing": 2,
+            "maxItems": -1,
+            "sortDirection": "asc",
+            "filterContent": true,
+            "unfilteredLabel": "All resources",
+            "initialFilter": "all",
+            "searchContent": true,
+            "debounce": 500,
+            "allowedSortAndFilterOptions": [
+              {
+                "name": "first_Name",
+                "type": "String"
+              },
+              {
+                "name": "last_Name",
+                "type": "String"
+              },
+              {
+                "name": "company",
+                "type": "String"
+              }
+            ],
+            "pagination": true,
+            "pagColor": "primary",
+            "pagVariant": "text",
+            "pagSize": "medium",
+            "pagShape": "round",
+            "showPageLabel": true,
+            "pagSiblingCount": 1,
+            "pagShowFirstLastButtons": true,
+            "pagBoundaryCount": 1,
+            "pagHideNextPrev": false,
+            "pagItemsPerPage": 20,
+            "pagPosition": "flex-end",
+            "pagShowItemsPerPageSelector": true,
+            "pagItemsPerPageSelectorOptions": "5,10,25,50",
+            "sortSearchFilterBarPosition": "flex-end",
+            "sortFilterButtonColor": "primary",
+            "remoteData": false,
+            "eventListenerSortName": "3345b152-8863-4825-a479-99366d2362a0_sort",
+            "eventListenerSearchName": "3345b152-8863-4825-a479-99366d2362a0_search",
+            "eventListenerFilterName": "3345b152-8863-4825-a479-99366d2362a0_filter",
+            "overscanCount": 10,
+            "height": 300,
+            "heightOfItems": 40,
+            "allowDynamicHeight": false,
+            "sortContent": true,
+            "pageLimits": ""
+          },
+          "slotProps": {},
+          "classes": {
+            "root": [
+              "p-8"
+            ]
+          }
+        },
+        "9315facc-f974-4882-ba70-8aa66ebd8536": {
+          "definitionId": "2a5d602c-9258-4428-8c18-203f9185d7ce",
+          "id": "9315facc-f974-4882-ba70-8aa66ebd8536",
+          "name": "Text_ZAVg",
+          "slots": {},
+          "options": {
+            "value": {
+              "model": "{\u0022blocks\u0022:[{\u0022key\u0022:\u0022aosmk\u0022,\u0022text\u0022:\u0022First name: first_Name Last Name: last_Name\u200B\u0022,\u0022type\u0022:\u0022header-five\u0022,\u0022depth\u0022:0,\u0022inlineStyleRanges\u0022:[{\u0022offset\u0022:0,\u0022length\u0022:11,\u0022style\u0022:\u0022CUSTOM_TEXT_DECORATION_underline\u0022},{\u0022offset\u0022:23,\u0022length\u0022:10,\u0022style\u0022:\u0022CUSTOM_TEXT_DECORATION_underline\u0022},{\u0022offset\u0022:0,\u0022length\u0022:11,\u0022style\u0022:\u0022CUSTOM_COLOR_#1B7958\u0022},{\u0022offset\u0022:23,\u0022length\u0022:10,\u0022style\u0022:\u0022CUSTOM_COLOR_#1b7958\u0022}],\u0022entityRanges\u0022:[{\u0022offset\u0022:12,\u0022length\u0022:10,\u0022key\u0022:0},{\u0022offset\u0022:34,\u0022length\u0022:9,\u0022key\u0022:1}],\u0022data\u0022:{}}],\u0022entityMap\u0022:{\u00220\u0022:{\u0022type\u0022:\u0022DATACHIP\u0022,\u0022mutability\u0022:\u0022IMMUTABLE\u0022,\u0022data\u0022:{\u0022datachip\u0022:{\u0022type\u0022:\u0022context\u0022,\u0022sourceId\u0022:\u002201a25a4a-3b3b-7706-a74c-00e0dd456637\u0022,\u0022sourceType\u0022:\u0022tableV3\u0022,\u0022key\u0022:\u0022first_Name\u0022,\u0022kind\u0022:\u0022String\u0022,\u0022tableName\u0022:\u0022customers_500000\u0022,\u0022subchip\u0022:\u0022\u0022}}},\u00221\u0022:{\u0022type\u0022:\u0022DATACHIP\u0022,\u0022mutability\u0022:\u0022IMMUTABLE\u0022,\u0022data\u0022:{\u0022datachip\u0022:{\u0022type\u0022:\u0022context\u0022,\u0022sourceId\u0022:\u002201a25a4a-3b3b-7706-a74c-00e0dd456637\u0022,\u0022sourceType\u0022:\u0022tableV3\u0022,\u0022key\u0022:\u0022last_Name\u0022,\u0022kind\u0022:\u0022String\u0022,\u0022tableName\u0022:\u0022customers_500000\u0022,\u0022subchip\u0022:\u0022\u0022}}}}}",
+              "fonts": []
+            },
+            "maxWidth": "",
+            "minWidth": "",
+            "palette": {
+              "name": "toca",
+              "colours": [
+                "#ffffff",
+                "#dcdcdc",
+                "#bbbbbb",
+                "#707070",
+                "#e91e63",
+                "#470e3b",
+                "#ad1457",
+                "#682e40",
+                "#880e4f",
+                "#1565C0",
+                "#6a1b9a",
+                "#551046"
+              ]
+            },
+            "eventListenerName": "9315facc-f974-4882-ba70-8aa66ebd8536_setValue"
+          },
+          "slotProps": {},
           "classes": {
             "root": []
           }

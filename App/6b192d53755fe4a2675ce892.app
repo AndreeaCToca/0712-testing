@@ -16,8 +16,37 @@
         "slug": "",
         "name": "Home",
         "hidden": false,
-        "restricted": false,
-        "parameters": []
+        "restricted": true,
+        "parameters": [
+          {
+            "key": "modalFullHeight",
+            "type": "boolean",
+            "value": "false"
+          },
+          {
+            "key": "modalWidth",
+            "type": "string",
+            "value": "\u0022lg\u0022"
+          },
+          {
+            "key": "dynamic",
+            "type": "boolean",
+            "value": "false"
+          },
+          {
+            "key": "dynamicSource",
+            "type": "parameter"
+          },
+          {
+            "key": "dynamicKey",
+            "type": "string"
+          },
+          {
+            "key": "modalTitle",
+            "type": "boolean",
+            "value": "true"
+          }
+        ]
       },
       {
         "id": "f513f585-76e1-4a84-829d-10f053bdd3c6",
@@ -60,6 +89,14 @@
         "type": "listener",
         "meta": {
           "apiKey": "d309d745-cdd7-416c-b78a-d7bb012be3b9"
+        }
+      },
+      {
+        "entityId": "d4669fcc-8cf5-4040-9d9c-9929499548f6",
+        "type": "datastore",
+        "meta": {
+          "projectId": null,
+          "datastoreType": "Internal"
         }
       }
     ],
