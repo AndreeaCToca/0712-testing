@@ -1,0 +1,46 @@
+{
+  "metadata": {
+    "id": "7ad77d1b-f5eb-4dc2-b12e-22f95afebcb1",
+    "platformVersion": "10.0.0",
+    "schemaVersion": "1.0.0"
+  },
+  "content": {
+    "listenerId": "7ad77d1b-f5eb-4dc2-b12e-22f95afebcb1",
+    "public": false,
+    "apiKeys": [
+      {
+        "name": "DefaultKey",
+        "expirationDate": "2027-12-08T10:15:45Z",
+        "key": "1bf22378-629a-4ec7-a448-e8017e7d2bd5"
+      },
+      {
+        "name": "toca.app.85188e7d-9a43-4a08-9f03-47c953f3794d",
+        "expirationDate": "2100-01-01T00:00:00Z",
+        "key": "3f2976d7-3b07-44c5-a329-d405f4c20549"
+      }
+    ],
+    "inputs": [
+      {
+        "key": "index",
+        "type": "String"
+      },
+      {
+        "key": "customer_Id",
+        "type": "String"
+      },
+      {
+        "key": "first_Name",
+        "type": "String"
+      },
+      {
+        "key": "last_Name",
+        "type": "String"
+      }
+    ],
+    "workflowId": "c1b7bbd2-a163-4de4-8311-5722dd4c2398",
+    "deactivated": false,
+    "workspaceId": "11f9b659-a3aa-4857-8d41-48918da42acb",
+    "resourceId": "7ad77d1b-f5eb-4dc2-b12e-22f95afebcb1",
+    "name": "add_customers_500000_table_row"
+  }
+}

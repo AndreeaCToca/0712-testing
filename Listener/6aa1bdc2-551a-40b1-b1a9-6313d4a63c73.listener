@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "id": "6aa1bdc2-551a-40b1-b1a9-6313d4a63c73",
+    "platformVersion": "10.0.0",
+    "schemaVersion": "1.0.0"
+  },
+  "content": {
+    "listenerId": "6aa1bdc2-551a-40b1-b1a9-6313d4a63c73",
+    "public": false,
+    "apiKeys": [
+      {
+        "name": "DefaultKey",
+        "expirationDate": "2027-12-08T10:15:45Z",
+        "key": "0f8d0afc-7500-49c5-81c9-7fb8cf94802a"
+      },
+      {
+        "name": "toca.app.d2c896a3-b12d-4d5c-ab97-7629b4c64365",
+        "expirationDate": "2100-01-01T00:00:00Z",
+        "key": "230b0acd-bcac-41b4-9ffa-117d33b6d9c0"
+      }
+    ],
+    "inputs": [
+      {
+        "key": "id",
+        "type": "string"
+      },
+      {
+        "key": "index",
+        "type": "String"
+      },
+      {
+        "key": "customer_Id",
+        "type": "String"
+      },
+      {
+        "key": "first_Name",
+        "type": "String"
+      },
+      {
+        "key": "last_Name",
+        "type": "String"
+      }
+    ],
+    "workflowId": "2bd2ef07-7a32-406a-86dc-092001e783a8",
+    "deactivated": false,
+    "workspaceId": "11f9b659-a3aa-4857-8d41-48918da42acb",
+    "resourceId": "6aa1bdc2-551a-40b1-b1a9-6313d4a63c73",
+    "name": "update_customers_500000_table_row"
+  }
+}

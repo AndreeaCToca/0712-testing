@@ -1,0 +1,40 @@
+{
+  "metadata": {
+    "id": "08df55df-2f42-4224-80cf-ec59582d7e60",
+    "platformVersion": "10.0.0",
+    "schemaVersion": "1.0.0"
+  },
+  "content": {
+    "appId": "6b192d53755fe4a2675ce892",
+    "description": "Administrator",
+    "permissions": [
+      {
+        "resourceId": "add_customers_500000_table_row",
+        "resourceType": "Listener",
+        "permissions": [
+          "Read",
+          "Execute"
+        ]
+      },
+      {
+        "resourceId": "delete_customers_500000_table_row",
+        "resourceType": "Listener",
+        "permissions": [
+          "Read",
+          "Execute"
+        ]
+      },
+      {
+        "resourceId": "update_customers_500000_table_row",
+        "resourceType": "Listener",
+        "permissions": [
+          "Read",
+          "Execute"
+        ]
+      }
+    ],
+    "workspaceId": "11f9b659-a3aa-4857-8d41-48918da42acb",
+    "resourceId": "08df55df-2f42-4224-80cf-ec59582d7e60",
+    "name": "Administrator"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "dependencies": {
+    "actionDetails": [
+      {
+        "definitionId": "69c7447c-e71a-4849-862f-18e509c0e3bc",
+        "name": "Add Row to Table",
+        "version": "4.0.1"
+      }
+    ]
+  }
+}

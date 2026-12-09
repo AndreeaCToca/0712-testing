@@ -1,0 +1,41 @@
+{
+  "metadata": {
+    "id": "12e59cff-ab5f-4fe2-8b9f-42b640b63a45",
+    "platformVersion": "10.0.0",
+    "schemaVersion": "1.0.0"
+  },
+  "content": {
+    "pageId": "12e59cff-ab5f-4fe2-8b9f-42b640b63a45",
+    "dashBoardId": "6b192d53755fe4a2675ce892",
+    "title": "Home",
+    "layout": {
+      "version": "2",
+      "rootComponentId": "285aced1-6d6f-452e-8166-11fae3eb49a3",
+      "components": {
+        "285aced1-6d6f-452e-8166-11fae3eb49a3": {
+          "definitionId": "@tocabot/app/page-root",
+          "id": "285aced1-6d6f-452e-8166-11fae3eb49a3",
+          "options": {},
+          "slots": {
+            "root": []
+          },
+          "classes": {
+            "root": []
+          }
+        }
+      },
+      "viewports": {
+        "414": [],
+        "768": [],
+        "1280": [],
+        "1440": []
+      }
+    },
+    "parameters": [],
+    "deleted": false,
+    "version": "0.0.0",
+    "workspaceId": "11f9b659-a3aa-4857-8d41-48918da42acb",
+    "resourceId": "12e59cff-ab5f-4fe2-8b9f-42b640b63a45",
+    "name": "Home"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "metadata": {
+    "id": "e31ead91-2f23-4829-8fdb-929ab29476e3",
+    "platformVersion": "10.0.0",
+    "schemaVersion": "1.0.0"
+  },
+  "content": {
+    "listenerId": "e31ead91-2f23-4829-8fdb-929ab29476e3",
+    "public": false,
+    "apiKeys": [
+      {
+        "name": "DefaultKey",
+        "expirationDate": "2027-12-08T10:15:46Z",
+        "key": "32014c83-0761-419c-8462-e3725764cdaa"
+      },
+      {
+        "name": "toca.app.44792d00-ece0-42b4-8c1c-2b0f2c71513c",
+        "expirationDate": "2100-01-01T00:00:00Z",
+        "key": "d309d745-cdd7-416c-b78a-d7bb012be3b9"
+      }
+    ],
+    "inputs": [
+      {
+        "key": "id",
+        "type": "string"
+      }
+    ],
+    "workflowId": "7f5540f4-905b-45ca-ae09-cb8cba896e34",
+    "deactivated": false,
+    "workspaceId": "11f9b659-a3aa-4857-8d41-48918da42acb",
+    "resourceId": "e31ead91-2f23-4829-8fdb-929ab29476e3",
+    "name": "delete_customers_500000_table_row"
+  }
+}
