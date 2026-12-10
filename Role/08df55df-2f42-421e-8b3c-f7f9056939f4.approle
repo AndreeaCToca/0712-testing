@@ -7,39 +7,7 @@
   "content": {
     "appId": "6b192d53755fe4a2675ce892",
     "description": "A logged-in user",
-    "permissions": [
-      {
-        "resourceId": "12e59cff-ab5f-4fe2-8b9f-42b640b63a45",
-        "resourceType": "AppPage",
-        "permissions": [
-          "Read"
-        ]
-      },
-      {
-        "resourceId": "add_customers_500000_table_row",
-        "resourceType": "Listener",
-        "permissions": [
-          "Read",
-          "Execute"
-        ]
-      },
-      {
-        "resourceId": "delete_customers_500000_table_row",
-        "resourceType": "Listener",
-        "permissions": [
-          "Read",
-          "Execute"
-        ]
-      },
-      {
-        "resourceId": "update_customers_500000_table_row",
-        "resourceType": "Listener",
-        "permissions": [
-          "Read",
-          "Execute"
-        ]
-      }
-    ],
+    "permissions": [],
     "workspaceId": "11f9b659-a3aa-4857-8d41-48918da42acb",
     "resourceId": "08df55df-2f42-421e-8b3c-f7f9056939f4",
     "name": "Authenticated"
